@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>xTech Developer Portal</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  html, body {
+    height: 100%;
+  }
+
+  body {
+    font-family: 'Roboto', Arial, sans-serif;
+    background: linear-gradient(180deg, #0d1b2e 0%, #0d1b2e 55%, #574b7c 100%);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .glow {
+    position: absolute;
+    width: 900px;
+    height: 900px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(130,117,177,0.35) 0%, rgba(130,117,177,0) 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+  }
+
+  .container {
+    text-align: center;
+    padding: 40px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .eyebrow {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: #8275b1;
+    margin-bottom: 24px;
+  }
+
+  h1 {
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    background: linear-gradient(180deg, #ffffff 0%, #8275b1 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .subtitle {
+    font-size: 18px;
+    font-weight: 400;
+    color: #999999;
+    max-width: 520px;
+    margin: 0 auto 48px;
+    line-height: 1.5;
+  }
+
+  .coming-soon {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #ffffff;
+    background: linear-gradient(0deg, #574b7c 0%, #8275b1 100%);
+    padding: 12px 32px;
+    border-radius: 999px;
+    margin-bottom: 40px;
+  }
+
+  .cta {
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    text-decoration: none;
+    border: 1px solid #8275b1;
+    padding: 14px 32px;
+    border-radius: 8px;
+    transition: background 0.2s ease, border-color 0.2s ease;
+  }
+
+  .cta:hover {
+    background: rgba(130, 117, 177, 0.15);
+    border-color: #ffffff;
+  }
+
+  footer {
+    position: absolute;
+    bottom: 32px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    font-size: 12px;
+    color: #676767;
+    letter-spacing: 1px;
+    z-index: 1;
+  }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="container">
+    <div class="eyebrow">Blaise xTech Competition</div>
+    <h1>xTech Developer Portal</h1>
+    <p class="subtitle">The home for Blaise SDK docs, sample apps, and developer resources is on its way.</p>
+    <div class="coming-soon">Coming soon...</div>
+    <br>
+    <a class="cta" href="https://www.herox.com/xTechIdeaCompetition" target="_blank" rel="noopener">Visit the xTech Competition →</a>
+  </div>
+  <footer>FORWARD EDGE-AI</footer>
+</body>
+</html>
